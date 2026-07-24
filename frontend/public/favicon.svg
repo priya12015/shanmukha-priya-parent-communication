@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Background with rounded corners -->
+  <rect width="100" height="100" rx="18" ry="18" fill="#FFF5EC"/>
+  <!-- Border -->
+  <rect width="100" height="100" rx="18" ry="18" fill="none" stroke="#D4600A" stroke-width="4"/>
+
+  <!-- Graduation Cap - top flat diamond shape -->
+  <polygon points="50,18 82,32 50,46 18,32" fill="#D4600A"/>
+
+  <!-- Cap underside / rim -->
+  <path d="M28,37 L28,52 Q50,60 72,52 L72,37" fill="none" stroke="#D4600A" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Tassel string -->
+  <line x1="82" y1="32" x2="82" y2="55" stroke="#D4600A" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Robot head (tassel end) -->
+  <rect x="74" y="55" width="16" height="14" rx="3" ry="3" fill="#FFF5EC" stroke="#D4600A" stroke-width="3.5"/>
+  <!-- Robot eyes -->
+  <circle cx="79" cy="60" r="1.8" fill="#D4600A"/>
+  <circle cx="85" cy="60" r="1.8" fill="#D4600A"/>
+  <!-- Robot mouth -->
+  <line x1="78" y1="65" x2="86" y2="65" stroke="#D4600A" stroke-width="2" stroke-linecap="round"/>
+  <!-- Robot antenna -->
+  <line x1="82" y1="55" x2="82" y2="50" stroke="#D4600A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="82" cy="49" r="2" fill="#D4600A"/>
+</svg>
