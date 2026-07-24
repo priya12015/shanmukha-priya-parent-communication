@@ -7,6 +7,7 @@ An AI-powered Parent Communication Portal designed to improve communication betw
 ## 📖 Project Overview
 
 The Parent Communication Portal is a full-stack web application that enables seamless communication between educational institutions and parents. It provides a centralized platform for monitoring student performance, attendance, assignments, examinations, notifications, and fee reminders.
+live demo https://parent-communication-frontend-knav.vercel.app/login
 
 The backend incorporates Artificial Intelligence using Retrieval-Augmented Generation (RAG), LangChain, LangGraph, and Ollama to deliver context-aware academic assistance and intelligent recommendations.
 
